@@ -1,0 +1,436 @@
+/* Navbar link styling */
+.nav-link {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333 !important;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+/* Hover effect */
+.nav-hover:hover {
+  color: #0d6efd !important;
+  border-bottom: 2px solid #0d6efd;
+}
+
+/* Sign up button */
+.signup-btn {
+  padding: 6px 18px;
+  font-size: 15px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.signup-btn:hover {
+  background-color: #084298;
+  transform: translateY(-1px);
+}
+/* Footer css */
+
+.footer {
+  background: linear-gradient(180deg, #1b1f23, #111);
+  color: #ccc;
+  padding: 40px 0 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Brand */
+.footer-brand h4 {
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  max-width: 320px;
+  line-height: 1.6;
+}
+
+/* Quick Links */
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.3s ease;
+}
+
+.footer-links span {
+  color: #555;
+}
+
+.footer-links a:hover {
+  color: #0d6efd;
+}
+
+/* Social Icons */
+.footer-social {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-social a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ccc;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+  background: #0d6efd;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* Bottom */
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 25px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+/* home page */
+
+/* Hero Section */
+.hero-section {
+  height: 90vh;
+  background: linear-gradient(135deg, #ffffff, #f7f7f7);
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-top: 10px;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+}
+
+/* Features */
+.features-section {
+  background-color: #fff;
+}
+
+.section-title {
+  font-weight: 600;
+  color: #111;
+}
+
+.feature-card {
+  background: #fafafa;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* CTA */
+.cta-section {
+  background-color: #111;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.cta-section p {
+  color: #ccc;
+}
+/* About section Css*/
+
+/* Header */
+.about-header {
+  height: 50vh;
+  background: linear-gradient(135deg, #ffffff, #f5f5f5);
+}
+
+.about-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.about-header p {
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Content */
+.about-content h2 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.about-content p {
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Values */
+.about-values {
+  background-color: #fafafa;
+  padding: 60px 0;
+}
+
+.value-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.value-card h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+/* Contact page */
+
+/* Header */
+.contact-header {
+  height: 45vh;
+  background: linear-gradient(135deg, #ffffff, #f6f6f6);
+}
+
+.contact-header h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.contact-header p {
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Section */
+.contact-info,
+.contact-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  height: 100%;
+}
+
+.contact-info h4,
+.contact-form h4 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info ul li {
+  margin-bottom: 12px;
+  color: #555;
+}
+
+.contact-info span {
+  margin-left: 5px;
+}
+
+/* Form */
+.form-label {
+  font-weight: 500;
+}
+
+.form-control {
+  border-radius: 8px;
+}
+
+button.btn-dark {
+  padding: 10px 25px;
+}
+/* Services page */
+
+/* Header */
+.services-header {
+  height: 45vh;
+  background: linear-gradient(135deg, #ffffff, #f6f6f6);
+}
+
+.services-header h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.services-header p {
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Services */
+.service-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  text-align: center;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.service-card h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #555;
+}
+
+/* CTA */
+.services-cta {
+  background-color: #111;
+  color: #fff;
+  padding: 60px 0;
+}
+
+.services-cta p {
+  color: #ccc;
+}
+/* Adding some special nav css*/
+
+.nav-link.active {
+  font-weight: 600;
+  color: #0d6efd !important;
+}
+/* Auth... page signup css*/
+
+.auth-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffffff, #f5f5f5);
+}
+
+.auth-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eee;
+}
+
+.auth-card h3 {
+  font-weight: 600;
+}
+
+.form-control {
+  border-radius: 8px;
+}
+
+.auth-link {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.auth-link span {
+  color: #0d6efd;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.auth-link span:hover {
+  text-decoration: underline;
+}
+/* Image css */
+.hero-section {
+  min-height: 90vh;
+  background-image: url("../assets/sweet.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Dark overlay for text readability */
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 80px 20px;
+  border-radius: 12px;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  color: #eaeaea;
+}
+
+/* Buttons */
+.hero-buttons .btn {
+  padding: 10px 25px;
+}
